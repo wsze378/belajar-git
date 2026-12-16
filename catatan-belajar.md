@@ -6,3 +6,4 @@
 - [x] Belajar push dan pull
 - [ ] Belajar branch
 - [x] Belajar clone dari warnet
+- [x] Eksperimen di branch
