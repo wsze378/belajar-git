@@ -5,3 +5,4 @@
 - [x] Commit pertama
 - [ ] Belajar push dan pull
 - [ ] Belajar branch
+- [x] Belajar clone dari warnet
