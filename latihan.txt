@@ -1,3 +1,4 @@
 latihan terminal pertama 
 sekarang gw edit dari vs code
 commit kali ini tanpa terminal
+test baris ini di buat di branch testing branch
