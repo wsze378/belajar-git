@@ -1,1 +1,2 @@
 latihan terminal pertama 
+sekarang gw edit dari vs code
